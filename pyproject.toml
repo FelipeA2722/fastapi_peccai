@@ -1,0 +1,7 @@
+[project]
+name = "Fast-peccai-API"
+version = "0.1.0"
+description = "refatorando codigo antigo em JS para fastAPI"
+authors = [
+    {name = "Felipe", email = "felipe.araujo.c18@gmail.com"}
+]
