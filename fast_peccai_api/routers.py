@@ -4,4 +4,3 @@ router = APIRouter(
     prefix="/api/v1/peccai",
     tags=["peccai"],
 )
-
